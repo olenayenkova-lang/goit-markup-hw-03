@@ -11,6 +11,7 @@
   width: calc((100% - 72px) / 4);
   background-color: #fff;
   text-align: center;
+  border-radius: 0 0 4px 4px;
 }
 
 .team-info {
