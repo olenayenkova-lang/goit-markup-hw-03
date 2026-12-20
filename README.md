@@ -1,28 +1,54 @@
-# goit-markup-hw-01
+# goit-markup-hw-03
 
-Домашнє завдання з HTML-розмітки: односторінковий сайт WebStudio.
+Домашнє завдання з HTML та CSS: односторінковий сайт **WebStudio**.
+У цій роботі додано стилізацію геометрії та позиціювання елементів за макетом.
+
+## Посилання
+
+- Репозиторій: https://github.com/olenayenkova-lang/goit-markup-hw-03
+- Жива сторінка: https://olenayenkova-lang.github.io/goit-markup-hw-03/
 
 ## Опис
 
-Сторінка містить хедер із навігацією та контактами, секції Hero,
-Features і Team, а також футер. Розмітка виконана за макетом
-із використанням семантичних тегів.
+Сторінка складається з хедера з навігацією та контактами, секцій Hero,
+Features, Team і Portfolio та футера. Розмітка семантична, секції
+розташовані одна під одною, контент обмежений контейнером шириною 1158px.
 
 ## Структура проєкту
 
-goit-markup-hw-01/
+```
+goit-markup-hw-03/
+├── css/
+│   ├── main.css
+│   ├── common.css
+│   ├── header.css
+│   ├── hero.css
+│   ├── features.css
+│   ├── team.css
+│   ├── portfolio.css
+│   └── footer.css
 ├── images/
-│   ├── team-1.jpg
-│   ├── team-2.jpg
-│   ├── team-3.jpg
-│   └── team-4.jpg
-└── index.html
+├── index.html
+├── README.md
+└── .gitignore
+```
+
+## Організація стилів
+
+- `main.css` містить лише імпорти інших файлів.
+- `common.css` описує базові стилі, `.container`, `.section` і `.sr-only`.
+- Решта файлів стилізує відповідні блоки сторінки.
+- `modern-normalize` підключено через CDN перед основними стилями.
+- Шрифти Raleway та Roboto підключено з Google Fonts одним посиланням.
 
 ## Запуск
 
-Відкрийте файл `goit-markup-hw-01/index.html` у браузері.
+Відкрийте `index.html` у браузері або запустіть його через розширення
+Live Server у VS Code.
 
 ## Технології
 
 - HTML5
-- Prettier для форматування коду
+- CSS3 (Flexbox)
+- modern-normalize
+- Prettier
